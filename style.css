@@ -1,0 +1,326 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #f0f0f0, #dddddd);
+}
+
+/* HEADER */
+.centerHW {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+}
+
+.centerHW img {
+    height: 30px;
+    width: auto;
+    border-style: groove;
+    border-color: white;
+}
+
+.centerHW h1 {
+    margin: 0;
+    padding: 0;
+    font-size: 30px;
+    color: white;
+    padding-left: 5px;
+}
+
+.redFlag {
+    width: auto;
+    height: 50px;
+    background-color: #AA151B;
+}
+
+/*NAVEGATION*/
+
+nav {
+    text-align: center;
+}
+
+ul {
+    align-content: center;
+    height: 50px;
+    list-style: none;
+}
+
+li {
+    padding: 0 8px;
+    display: inline-block;
+    height: 40px;
+}
+
+.orangeFlag {
+    width: auto;
+    height: 50px;
+    background-color: #ffffff; /* Teste de respiro visual (cor antiga vermelho bandeira) */
+    border-bottom: 1px solid #cccccc;
+}
+
+.orangeFlag ul li a {
+    align-content: center;
+    display: inline-block;
+    height: 30px; /* Ajustado para alinhar melhor o hover */
+    margin-top: 5px;
+    text-decoration: none;
+    border-radius: 5px;
+    padding: 0 12px;
+    color: #333333; /* Texto escuro e legível */
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.orangeFlag ul li a:hover {
+    background-color: #AA151B;
+    color: #F1BF00;
+    text-shadow: none; 
+}
+
+.active-link {
+    background-color: #AA151B !important;
+    color: #F1BF00 !important;
+    border: none;
+    text-shadow: none;
+}
+
+/*INFO-MAIN*/
+
+main {
+    flex-grow: 1;
+}
+
+.container {
+    padding: 10px 0;
+}
+
+.PrimCont {
+    display: flex;
+    height: auto;
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.PrimCont1 {
+    text-align: center;
+    width: 500px;
+    margin: 0 auto;
+}
+
+.PrimCont1 img {
+    height: auto;
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.PrimCont1 figcaption {
+    margin-top: -2px;
+    font-size: 16px;
+    font-style: italic;
+    color: #333;
+}
+
+.PrimCont2 {
+    height: auto;
+    width: 500px;
+    display: inline-block;
+    margin: 0 auto;
+}
+
+.PrimCont2 h2 {
+    text-align: center;
+}
+
+.PrimCont2 h3 {
+    font-style: italic;
+    font-size: 0.75em;
+    text-align: center;
+}
+
+.PrimCont2 p {
+    font-size: 1.4em;
+    text-align: justify;
+    text-indent: 40px;
+    padding: 10px 10px;
+    line-height: 25px;
+}
+
+.post {
+    text-align: center;
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.post img {
+    height: auto;
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.post h2 {
+    padding: 10px;
+    text-align: left;
+}
+
+.post figcaption {
+    margin-top: -2px;
+    font-size: 16px;
+    font-style: italic;
+    color: #333;
+    padding-bottom: 10px;
+}
+
+.PrimCont p {
+    text-indent: 40px;
+    font-size: 1.5em;
+    text-align: justify;
+}
+
+/*Cards*/
+
+.cardContainer {
+    display: flex;
+    height: auto;
+    width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.cardLink {
+    height: 350px;
+    width: 300px;
+    align-content: center;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+}
+
+.cardItem {
+    width: 280px;
+    overflow: hidden;
+    border-radius: 15px;
+    border-color: aliceblue;
+    background-color: white; /* Adicionado fundo branco para destacar do gradiente do body */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cardItem:hover {
+    border-style: none;
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0px 15px 25px rgba(0, 0, 0, 0.15); /* Sombra suavizada */
+}
+
+.cardItem img {
+    width: 100%; /* largura do card */
+    height: 180px;
+    object-fit: cover;
+}
+
+.cardItem h3 {
+    margin-top: 15px;
+}
+
+.cardItem p {
+    margin-top: 10px;
+    padding: 0 10px;
+}
+
+.cardItem p em {
+    font-size: 14px; /* Aumentado de 10px para ler melhor */
+    color: #AA151B; /* chamada para ação */
+}
+
+/*FOOTER*/
+
+footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 15px 0; /* Espaçamento interno adicionado */
+    margin-top: auto; /* Empurra o footer para o final */
+}
+
+.containerC {
+    width: 1000px;
+    height: auto;
+}
+
+/*LA CASA DE PAPEL*/
+
+.casa-hero {
+    background-image: url('image/LACASA.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 400px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+/* Fonte estilo máquina de escrever */
+.maquina-escrever {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 3em;
+    text-transform: uppercase;
+    margin-top: 100px;
+}
+
+.resumo-section {
+    padding: 40px 20px;
+    background-color: #fdfbf7;
+}
+
+.resumo-section h2 {
+    text-align: center;
+    color: #AA151B;
+    margin-bottom: 25px;
+    font-size: 2.2em;
+}
+
+.resumo-bloco {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.resumo-bloco p {
+    font-size: 1.3em;
+    line-height: 1.8;
+    text-align: justify;
+    text-indent: 40px;
+    margin-bottom: 20px;
+    color: #333333;
+}
+
+.resumo-bloco p:last-child {
+    margin-bottom: 0;
+}
+
+/* EFEITO DE TRANSIÇÃO DE PÁGINA */
+body {
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out;
+}
+
+body.loaded {
+    opacity: 1;
+}
+
+body.fade-out {
+    opacity: 0;
+}
